@@ -1,0 +1,59 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.container,
+div ,.inputbox {
+    display: flex;
+}
+
+.container {
+    width: 500px;
+    height: 300px;
+    background-color: #fff;
+    margin: 100px auto;
+    border-radius: 20px;
+    padding: 1rem;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-start;
+    background-color: rgba(255, 55, 2, 0.5);
+    color: #fff;
+}
+
+.pasa-generater {
+    margin-top: 5rem;
+}
+
+.pasa-generater .inputbox {
+    width: 300px;
+    background-color: #fff;
+    color: black;
+    font-size: 1.5rem;
+}
+
+.generate, .inputbox  {
+   border-radius: 10px;
+   align-items: center;
+   justify-content: center;
+}
+
+.generate {
+    padding: 1rem 2rem;
+    margin-left: 1rem;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.5s;
+    border: none;
+    background-color: blueviolet;
+}
+
+.generate:hover {
+    background-color: green;
+    color: #fff;
+
+}
